@@ -1,0 +1,157 @@
+.wx-auth-login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  
+  .wx-auth-login-card {
+    background: rgba(30, 30, 30, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .wx-auth-login-header {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+  
+  .wx-auth-login-title {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  
+  .wx-auth-login-subtitle {
+    color: #a0a0a0;
+    font-size: 16px;
+  }
+  
+  .wx-auth-form-group {
+    margin-bottom: 24px;
+  }
+  
+  .wx-auth-form-label {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+  
+  .wx-auth-form-input {
+    width: 100%;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+  }
+  
+  .wx-auth-form-input:focus {
+    outline: none;
+    border-color: #6366f1;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+  }
+  
+  .wx-auth-login-button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .wx-auth-login-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.2);
+  }
+  
+  .wx-auth-login-button:disabled {
+    background: #4b4b4b;
+    cursor: not-allowed;
+    transform: none;
+  }
+  
+  .wx-auth-forgot-password {
+    text-align: right;
+    margin-top: 16px;
+  }
+  
+  .wx-auth-forgot-password a {
+    color: #6366f1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+  
+  .wx-auth-forgot-password a:hover {
+    color: #8b5cf6;
+  }
+  
+  .wx-auth-divider {
+    margin: 28px 0;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #666666;
+  }
+  
+  .wx-auth-divider::before,
+  .wx-auth-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .wx-auth-divider span {
+    padding: 0 16px;
+    font-size: 14px;
+  }
+  
+  .wx-auth-social-login {
+    padding: 14px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    margin-top: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .wx-auth-social-login:hover {
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .wx-auth-alert-error {
+    background: rgba(255, 7, 7, 0.1);
+    border: 1px solid rgba(255, 7, 7, 0.2);
+    color: #ff0707;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
